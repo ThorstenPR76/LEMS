@@ -8,6 +8,8 @@ LEMS is an open, federated interoperability framework for **verified life events
 
 LEMS ist ein offenes, föderiertes Interoperabilitäts-Framework für **verifizierte Lebensereignisse und vertrauenswürdige Zustandsänderungen**.
 
+LEMS complements existing technologies such as X-Road, APEX and CloudEvents. It does not replace them.
+
 ## Start here / Hier beginnen
 
 ### Deutsch
