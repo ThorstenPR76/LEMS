@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LEMS Life Event Envelope \u2014 illustrative draft",
+  "type": "object",
+  "required": [
+    "event_id",
+    "event_type",
+    "publisher",
+    "issued_at",
+    "trust_level"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string"
+    },
+    "event_type": {
+      "type": "string"
+    },
+    "subject_reference": {
+      "type": "string"
+    },
+    "publisher": {
+      "type": "string"
+    },
+    "issued_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "effective_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "trust_level": {
+      "type": "string"
+    },
+    "bulletin_id": {
+      "type": "string"
+    },
+    "previous_event_id": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}
